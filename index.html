@@ -17,5 +17,21 @@
   <p>Welcome to my website, where I will be sharing about myself such as games that have made an impact on me and my qualifications. I have set up a page of my resume, showing my work experience, skills and projects that I have worked on. </p>
   <p>I feel that gaming is a big part of me and has contributed to form the person I am today. It has allowed me to meet a large range of personality and form new friendships that I wouldn't have other wised. I'll be sharing a list of games that have impacted me the most growing up and what they have given me over the years.</p>
   <p>Hope you enjoy your stay!</p>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script>
+    $('self').click(function){
+      var curr_color = $('self').css('border-color');
+      if (curr_color === 'rgb(7, 230, 7)'){
+        $('self').css('border-color', 'yellow');
+      }
+      if (curr_color === 'yellow'){
+        $('self').css('border-color', 'blue');
+      }
+      if (curr_color === 'blue'){
+         $('self').css('border-color', 'rgb(7, 230, 7)');
+      }
+    }
+  </script>
 </body>
 </html>
