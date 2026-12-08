@@ -20,16 +20,16 @@
 
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
   <script>
-    $('self').click(function(){
-      var curr_color = $('self').css('border-color');
+    $('#self').click(function(){
+      var curr_color = $('#self').css('border-color');
       if (curr_color === 'rgb(7, 230, 7)'){
-        $('self').css('border-color', 'yellow');
+        $('#self').css('border-color', 'rgb(255, 255, 0)');
       }
-      if (curr_color === 'yellow'){
-        $('self').css('border-color', 'blue');
+      else if (curr_color === 'rgb(255, 255, 0)'){
+        $('#self').css('border-color', 'rgb(0, 0, 255)');
       }
-      if (curr_color === 'blue'){
-         $('self').css('border-color', 'rgb(7, 230, 7)');
+      else if (curr_color === 'rgb(0, 0, 255)'){
+         $('#self').css('border-color', 'rgb(7, 230, 7)');
       }
     });
   </script>
